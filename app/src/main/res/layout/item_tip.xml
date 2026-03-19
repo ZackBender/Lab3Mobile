@@ -2,12 +2,11 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_margin="8dp"
-    >
+    android:layout_margin="@dimen/card_margin">
 
     <LinearLayout
         android:orientation="vertical"
-        android:padding="12dp"
+        android:padding="@dimen/card_padding"
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
@@ -19,7 +18,7 @@
 
         <TextView
             android:id="@+id/textTitle"
-            android:textSize="18sp"
+            android:textSize="@dimen/title_text_size"
             android:textStyle="bold"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"/>
@@ -27,12 +26,13 @@
         <ImageView
             android:id="@+id/imageTip"
             android:layout_width="match_parent"
-            android:layout_height="300dp"
+            android:layout_height="@dimen/card_image_height"
             android:scaleType="centerCrop"/>
 
         <TextView
             android:id="@+id/textDescription"
             android:maxLines="2"
+            android:ellipsize="end"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>
 

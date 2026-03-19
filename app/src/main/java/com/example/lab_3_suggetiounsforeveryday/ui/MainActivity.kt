@@ -19,6 +19,6 @@ class MainActivity : AppCompatActivity() {
 
         recycler.layoutManager = LinearLayoutManager(this)
 
-        recycler.adapter = TipAdapter(TipDataSource.getTips())
+        recycler.adapter = TipAdapter(TipDataSource.getTips(this))
     }
 }
