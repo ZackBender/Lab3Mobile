@@ -4,19 +4,19 @@
 
     <LinearLayout
         android:orientation="vertical"
-        android:padding="16dp"
+        android:padding="@dimen/detail_padding"
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
         <ImageView
             android:id="@+id/detailImage"
             android:layout_width="match_parent"
-            android:layout_height="220dp"
+            android:layout_height="@dimen/detail_image_height"
             android:scaleType="centerCrop"/>
 
         <TextView
             android:id="@+id/detailTitle"
-            android:textSize="22sp"
+            android:textSize="@dimen/detail_title_text_size"
             android:textStyle="bold"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"/>

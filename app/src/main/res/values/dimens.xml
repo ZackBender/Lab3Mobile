@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_margin">8dp</dimen>
+    <dimen name="card_padding">12dp</dimen>
+    <dimen name="card_image_height">300dp</dimen>
+    <dimen name="detail_padding">16dp</dimen>
+    <dimen name="detail_image_height">220dp</dimen>
+    <dimen name="title_text_size">18sp</dimen>
+    <dimen name="detail_title_text_size">22sp</dimen>
+</resources>

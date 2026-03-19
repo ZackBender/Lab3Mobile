@@ -1,3 +1,153 @@
 <resources>
-    <string name="app_name">Lab_3_suggetiounsForEveryDay</string>
+    <string name="app_name">Daily Mixing Tips</string>
+
+    <!-- Tip 1 -->
+    <string name="tip1_title">Gain Staging</string>
+    <string name="tip1_desc">Set proper input levels</string>
+    <string name="tip1_full">Proper gain staging ensures clean signal flow and prevents clipping in your mix.</string>
+
+    <!-- Tip 2 -->
+    <string name="tip2_title">High Pass Filter</string>
+    <string name="tip2_desc">Remove unnecessary low frequencies</string>
+    <string name="tip2_full">Use high pass filters to remove rumble and low-end noise from tracks that don\'t need bass.</string>
+
+    <!-- Tip 3 -->
+    <string name="tip3_title">Mix in Mono</string>
+    <string name="tip3_desc">Check your mix in mono</string>
+    <string name="tip3_full">Mono monitoring helps detect phase issues and balance problems.</string>
+
+    <!-- Tip 4 -->
+    <string name="tip4_title">Reference Tracks</string>
+    <string name="tip4_desc">Compare with professional tracks</string>
+    <string name="tip4_full">Reference tracks help you understand loudness, tone and balance.</string>
+
+    <!-- Tip 5 -->
+    <string name="tip5_title">Cut Before Boost</string>
+    <string name="tip5_desc">Use subtractive EQ first</string>
+    <string name="tip5_full">Reducing problematic frequencies often sounds more natural than boosting.</string>
+
+    <!-- Tip 6 -->
+    <string name="tip6_title">Use Panning</string>
+    <string name="tip6_desc">Place instruments in stereo field</string>
+    <string name="tip6_full">Panning separates instruments and creates width in the mix.</string>
+
+    <!-- Tip 7 -->
+    <string name="tip7_title">Control Reverb</string>
+    <string name="tip7_desc">Avoid excessive reverb</string>
+    <string name="tip7_full">Too much reverb can make the mix muddy and unfocused.</string>
+
+    <!-- Tip 8 -->
+    <string name="tip8_title">Compression Control</string>
+    <string name="tip8_desc">Use compression carefully</string>
+    <string name="tip8_full">Compression controls dynamics but overuse can kill energy.</string>
+
+    <!-- Tip 9 -->
+    <string name="tip9_title">Layer Sounds</string>
+    <string name="tip9_desc">Combine multiple sounds</string>
+    <string name="tip9_full">Layering instruments creates richer textures.</string>
+
+    <!-- Tip 10 -->
+    <string name="tip10_title">Volume Automation</string>
+    <string name="tip10_desc">Automate volume levels</string>
+    <string name="tip10_full">Automation helps maintain balance throughout the song.</string>
+
+    <!-- Tip 11 -->
+    <string name="tip11_title">Check with Headphones</string>
+    <string name="tip11_desc">Listen in headphones</string>
+    <string name="tip11_full">Headphones reveal details missed on speakers.</string>
+
+    <!-- Tip 12 -->
+    <string name="tip12_title">Different Speakers</string>
+    <string name="tip12_desc">Test on different systems</string>
+    <string name="tip12_full">A good mix should translate across devices.</string>
+
+    <!-- Tip 13 -->
+    <string name="tip13_title">Add Saturation</string>
+    <string name="tip13_desc">Use subtle saturation</string>
+    <string name="tip13_full">Saturation adds warmth and harmonics.</string>
+
+    <!-- Tip 14 -->
+    <string name="tip14_title">Leave Headroom</string>
+    <string name="tip14_desc">Keep space for mastering</string>
+    <string name="tip14_full">Leave about -6 dB headroom for mastering.</string>
+
+    <!-- Tip 15 -->
+    <string name="tip15_title">Organize Session</string>
+    <string name="tip15_desc">Keep your project organized</string>
+    <string name="tip15_full">Name tracks and use colors to stay efficient.</string>
+
+    <!-- Tip 16 -->
+    <string name="tip16_title">Bus Channels</string>
+    <string name="tip16_desc">Use group buses</string>
+    <string name="tip16_full">Processing groups saves CPU and keeps mixes consistent.</string>
+
+    <!-- Tip 17 -->
+    <string name="tip17_title">Control Low End</string>
+    <string name="tip17_desc">Manage bass frequencies</string>
+    <string name="tip17_full">Kick and bass should not fight for space.</string>
+
+    <!-- Tip 18 -->
+    <string name="tip18_title">Sidechain</string>
+    <string name="tip18_desc">Use sidechain compression</string>
+    <string name="tip18_full">Sidechain helps create rhythm and clarity.</string>
+
+    <!-- Tip 19 -->
+    <string name="tip19_title">Avoid Clipping</string>
+    <string name="tip19_desc">Watch your levels</string>
+    <string name="tip19_full">Clipping causes distortion and ruins mixes.</string>
+
+    <!-- Tip 20 -->
+    <string name="tip20_title">Creative Delay</string>
+    <string name="tip20_desc">Use delay for depth</string>
+    <string name="tip20_full">Delay effects create space and rhythmic echoes.</string>
+
+    <!-- Tip 21 -->
+    <string name="tip21_title">Take Breaks</string>
+    <string name="tip21_desc">Rest your ears</string>
+    <string name="tip21_full">Ear fatigue reduces mixing accuracy.</string>
+
+    <!-- Tip 22 -->
+    <string name="tip22_title">Balance First</string>
+    <string name="tip22_desc">Set levels before plugins</string>
+    <string name="tip22_full">A good balance solves most mix problems.</string>
+
+    <!-- Tip 23 -->
+    <string name="tip23_title">Stereo Imaging</string>
+    <string name="tip23_desc">Use stereo width carefully</string>
+    <string name="tip23_full">Too much widening can cause phase problems.</string>
+
+    <!-- Tip 24 -->
+    <string name="tip24_title">Check Phase</string>
+    <string name="tip24_desc">Monitor phase relationships</string>
+    <string name="tip24_full">Phase issues weaken the sound.</string>
+
+    <!-- Tip 25 -->
+    <string name="tip25_title">Short Reverbs</string>
+    <string name="tip25_desc">Use small room reverbs</string>
+    <string name="tip25_full">Short reverbs keep mixes clean.</string>
+
+    <!-- Tip 26 -->
+    <string name="tip26_title">Keep Mix Clean</string>
+    <string name="tip26_desc">Avoid overcrowded mixes</string>
+    <string name="tip26_full">Too many elements reduce clarity.</string>
+
+    <!-- Tip 27 -->
+    <string name="tip27_title">Watch Levels</string>
+    <string name="tip27_desc">Maintain proper track levels</string>
+    <string name="tip27_full">Balanced levels improve overall sound.</string>
+
+    <!-- Tip 28 -->
+    <string name="tip28_title">Effect Automation</string>
+    <string name="tip28_desc">Automate effects</string>
+    <string name="tip28_full">Automation keeps mixes dynamic.</string>
+
+    <!-- Tip 29 -->
+    <string name="tip29_title">Low Volume Test</string>
+    <string name="tip29_desc">Listen quietly</string>
+    <string name="tip29_full">If it sounds good quietly, balance is correct.</string>
+
+    <!-- Tip 30 -->
+    <string name="tip30_title">Trust Your Ears</string>
+    <string name="tip30_desc">Use your judgment</string>
+    <string name="tip30_full">Rules help, but ears decide.</string>
 </resources>

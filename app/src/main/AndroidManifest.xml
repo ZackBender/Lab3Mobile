@@ -12,9 +12,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Lab_3_suggetiounsForEveryDay" >
         <activity
-            android:name=".item_tip"
-            android:exported="false" />
-        <activity
             android:name=".ui.TipDetailActivity"
             android:exported="false" />
         <activity
